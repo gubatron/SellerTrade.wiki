@@ -1,4 +1,14 @@
-== TO DO:
+## SellerTrade
+
+Inspired by the OpenBazaar project we'll be hacking server-sided seller p2p network.
+ 
+Bitcoin integration will be done using Bitpay, meaning store owners must have a Bitpay API key, so seller anonymity is not a feature of this network as we look to have a distributed product catalog of legal goods only.
+ 
+All the stores will make a server-based p2p network, on which nodes collaborate to provide product indexing and search.
+ 
+Buyers only need a web browser pointed to seller.trade and a Bitcoin wallet to make purchases.
+
+## TO DO:
 
 - Build Bootstrap-DHT server at dht.seller.trade (https://github.com/bittorrent/bootstrap-dht)
 - Create a hardcoded list of products.
@@ -11,7 +21,7 @@
 - Product search results link to the nodes serving such products.
 - Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.
 
-== Technology Requirements
+## Technology Requirements
 
 - frostwire-jlibtorrent
 - One machine hosting Bootstrap DHT server, and HTTP redirector to announced peers.

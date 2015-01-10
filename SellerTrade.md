@@ -28,7 +28,7 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.
 
 ## Technology Requirements
-
+- Java 1.7 or higher.
 - frostwire-jlibtorrent
 - One machine hosting Bootstrap DHT server, and HTTP redirector to announced peers.
 - Jetty (or any servlet container)

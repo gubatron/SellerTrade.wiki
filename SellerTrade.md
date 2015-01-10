@@ -13,7 +13,7 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 ## TO DO:
 - ~~Point DNS records to seller.trade~~.
 - ~~Setup lighttpd redirect to lobby server.~~
-- Build and run hello-world lobby server using jetty. (jetty-client.jar, jetty-continuation.jar, jetty-http.jar, jetty-io.jar, jetty-security.jar, jetty-server.jar, jetty-servlet.jar, jetty-util.jar, jetty-websocket.jar)
+- Build and run hello-world lobby server using jetty. (jetty-client.jar, jetty-continuation.jar, jetty-http.jar, jetty-io.jar, jetty-security.jar, jetty-server.jar, jetty-servlet.jar, jetty-util.jar, jetty-websocket.jar, servlet-api.jar)
 - Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)
 - Create a hardcoded list of products (JSON).
 - ~~Open firewall port (6881) for Bootstrap-DHT server to accept requests from p2p nodes.~~

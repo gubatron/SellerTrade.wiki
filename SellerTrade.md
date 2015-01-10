@@ -2,9 +2,9 @@
 
 Inspired by the OpenBazaar project we'll be hacking a server-sided seller p2p network.
 
-Users come via web browser and are randomly redirected to any of the p2p nodes.
+Users come via web browser and are randomly redirected to any of the p2p nodes which act as search servers for the entire network and store fronts for their own products.
  
-Bitcoin integration will be done using Bitpay, meaning store owners must have a Bitpay API key, so seller anonymity is not a feature of this network as we look to have a distributed product catalog of legal goods only.
+Bitcoin integration will be done using Bitpay, all product listings will be handled in fiat currency (USD). Store owners are required to have a Bitpay API key this means seller anonymity is not a feature of this network, we want to have a distributed product catalog of legal goods only that competes with the likes of Amazon, eBay and Alibaba.
  
 All the stores will make a server-based p2p network, on which nodes collaborate to provide product indexing and search.
  

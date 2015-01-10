@@ -29,3 +29,11 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - frostwire-jlibtorrent
 - One machine hosting Bootstrap DHT server, and HTTP redirector to announced peers.
 - Jetty (or any servlet container)
+
+## Future Milestones
+
+- ***Products stored on a database engine of choice***. A seller could have hundreds or thousands of nodes running on the network connected to one or more product database servers. Nodes could be configured to serve search results of their entire catalog or specialized for subsections of products.
+
+- ***Shopping cart***. Given our time constrains, the current solution only allows one product per invoice. If the project is expanded sellers could enhance their product detail pages to lure in shoppers into related products from their catalogs and implement shopping cart features for their nodes.
+
+- ***Comissions***. In order to incentivize good nodes to advertise other store's products, upon product listing a seller could chose to offer a comission for referals. This way we could have nodes just serving search results from other stores.

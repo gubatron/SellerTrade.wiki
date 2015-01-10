@@ -19,10 +19,11 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - ~~Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
   to store nodes.~~
 - Create a hardcoded list of products (JSON).
+- Stores load products from a text file initially, if we have time we create a UI for this.
 - Stores announce themselves on `sha1("keyword")` for each distinct keyword related to products the stores are selling.
 - Stores should serve a search page, and a product page.
 - Store nodes respond via rest to search requests on `http://node.com/api/search?q=<keywords>`
-- Stores load products from a text file initially, if we have time we create a UI for this.
+
 - Product search results link to the nodes serving such products.
 - Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.
 

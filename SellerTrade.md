@@ -15,6 +15,7 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - Setup lighttpd redirect to lobby server.
 - Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)
 - Create a hardcoded list of products.
+- Open firewall port (6881) for Bootstrap-DHT server to accept requests from p2p nodes.
 - Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
   to store nodes.
 - Stores announce themselves on `sha1("keyword")` for each distinct keyword related to products the stores are selling.

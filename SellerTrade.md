@@ -18,9 +18,10 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - ~~Open firewall port (6881) for Bootstrap-DHT server to accept requests from p2p nodes.~~
 - ~~Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
   to store nodes.~~
-- Create a hardcoded list of products (JSON).
-- Stores load products from a text file initially, if we have time we create a UI for this.
-- Stores announce themselves on `sha1("keyword")` for each distinct keyword related to products the stores are selling.
+- ~~Create a hardcoded list of products.~~
+- TOMORROW: Stores load products from a text file initially, if we have time we create a UI for this.
+- ~~Stores announce themselves on DHT using `sha1("sellertrade:product:keyword:"+keyword)` for each distinct keyword related to products the stores are selling~~.
+- Implement HTTP/JSON Search servlet.
 - Stores should serve a search page, and a product page.
 - Store nodes respond via rest to search requests on `http://node.com/api/search?q=<keywords>`
 

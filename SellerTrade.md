@@ -8,11 +8,11 @@ Bitcoin integration will be done using Bitpay, meaning store owners must have a 
  
 All the stores will make a server-based p2p network, on which nodes collaborate to provide product indexing and search.
  
-Buyers only need a web browser pointed to seller.trade and a Bitcoin wallet to make purchases.
+Buyers only need a web browser pointed to [http://seller.trade](http://seller.trade) and a Bitcoin wallet to make purchases.
 
 ## TO DO:
 
-- Build Bootstrap-DHT server at dht.seller.trade (https://github.com/bittorrent/bootstrap-dht)
+- Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)
 - Create a hardcoded list of products.
 - Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
   to store nodes.

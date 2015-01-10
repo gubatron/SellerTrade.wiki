@@ -13,12 +13,12 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 ## TO DO:
 - ~~Point DNS records to seller.trade~~.
 - ~~Setup lighttpd redirect to lobby server.~~
-- Build and run hello-world lobby server using jetty. (jetty-client.jar, jetty-continuation.jar, jetty-http.jar, jetty-io.jar, jetty-security.jar, jetty-server.jar, jetty-servlet.jar, jetty-util.jar, jetty-websocket.jar, servlet-api.jar)
-- (ABORTED, using bittorrent's Bootstrap-DHT server) ~~Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)~~
-- Create a hardcoded list of products (JSON).
+- ~~Build and run hello-world lobby server using jetty. (jetty-client.jar, jetty-continuation.jar, jetty-http.jar, jetty-io.jar, jetty-security.jar, jetty-server.jar, jetty-servlet.jar, jetty-util.jar, jetty-websocket.jar, servlet-api.jar)~~
+- ~~Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)~~ `(ABORTED, using bittorrent.com's Bootstrap-DHT server)`
 - ~~Open firewall port (6881) for Bootstrap-DHT server to accept requests from p2p nodes.~~
-- Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
-  to store nodes.
+- ~~Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
+  to store nodes.~~
+- Create a hardcoded list of products (JSON).
 - Stores announce themselves on `sha1("keyword")` for each distinct keyword related to products the stores are selling.
 - Stores should serve a search page, and a product page.
 - Store nodes respond via rest to search requests on `http://node.com/api/search?q=<keywords>`

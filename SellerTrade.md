@@ -1,6 +1,8 @@
 ## SellerTrade
 
-Inspired by the OpenBazaar project we'll be hacking server-sided seller p2p network.
+Inspired by the OpenBazaar project we'll be hacking a server-sided seller p2p network.
+
+Users come via web browser and are randomly redirected to any of the p2p nodes.
  
 Bitcoin integration will be done using Bitpay, meaning store owners must have a Bitpay API key, so seller anonymity is not a feature of this network as we look to have a distributed product catalog of legal goods only.
  

@@ -11,7 +11,8 @@ All the stores will make a server-based p2p network, on which nodes collaborate 
 Buyers only need a web browser pointed to [http://seller.trade](http://seller.trade) and a Bitcoin wallet to make purchases.
 
 ## TO DO:
-
+- Point DNS records to seller.trade.
+- Setup lighttpd redirect to lobby server.
 - Build Bootstrap-DHT server at `dht.seller.trade` (https://github.com/bittorrent/bootstrap-dht)
 - Create a hardcoded list of products.
 - Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors

@@ -8,11 +8,9 @@ Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter
 
 On the other hand, Bitcoin users in developed countries don't have enough outlets to spend their bitcoins. We believe that enabling people to sell things for Bitcoin easily creates a positive cycle on which your Bitcoins become more useful and necessary as they can allow Bitcoin holders to buy more things, which in turn is what makes any currency valuable and useful. The more you can buy, the more Bitcoin you will need, the higher the demand for Bitcoin, and possibly the higher the price.
 
-Think for a second what blogs did for the publishing and writing industries. Blogs are a huge decentralized network of independent nodes we get to find through search engines, links from friends and rss feeds. When you look at Internet powerhouses like Amazon, eBay or even social networks like Facebook, you're looking at centralized marketplaces. 
+Think for a second what blogs did for the publishing and writing industries, how they enabled people from all over the world to write about very specific topics and find a long tail of niche audiences. Blogs are a huge decentralized network, however this network is made of independent nodes we get to find through search engines, links from friends and rss feeds. 
 
-Amazon and eBay managed to create businesses that couldn't have existed without the internet, they centralized millions of stores and sellers on their platforms putting together what feels like an endless catalog of products no megastore or mall could ever compete with, open 24/7.
-
-Facebook has done the same with what personal pages, blogs, personal photo galleries were for internet savy users 15 years ago, they've centralized, connected and given people tools which have made them an indispensable hub for hundreds of millions of people.
+When you look at Internet powerhouses like Amazon, eBay or even social networks like Facebook, these companies realized that they could create businesses that wouldn't have existed before the internet, what they did was aggregate store owners, content creators, and personal pages into central hubs with good enough tools to create what seem like endless catalogs of products and content available 24/7, no malls, megastores or content empires can compete against them, and so much centralization is not healthy, specially when I feel we've been used, hundreds of millions of people create and promote content while the likes of Facebook get all the advertising money while selling our private data. Meanwhile ebay and Amazon make millions of dollars in listing fees, advertisement and seller commissions.
 
 ## What if?
 

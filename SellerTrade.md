@@ -7,37 +7,41 @@ _Inspired by the OpenBazaar project ideals we'll be hacking a server-sided selle
 
 One of Bitcoin's biggest problem is the fact that it's not valued by itself, Bitcoin's intrinsic value should come through its usefulness. You see, a currency is only as valuable as it's useful, and it's only as useful as it is accepted in exchange for goods and services.
 
-Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter a world of global and local electronic commerce. The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay hefty fees that eliminate the possibility of selling products worth cents (micropayments).
+Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter a world of global and local electronic commerce. The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay hefty fees that puts e-commerce out of reach in the developed world, and the potential multibillion dollar market of microtransactions.
 
-On the other hand, Bitcoin users in developed countries don't have enough outlets to spend their bitcoins. We believe that enabling people to sell things for Bitcoin easily, creates a positive cycle of value.
+Another problem Bitcoin has is thatusers in developed countries don't feel the need to use it, and this is because they haven't found out outlets which will let them buy things their credit cards can't.
+
+We believe that if we enable any entrepreneur, in any part of the world, to sell any product no matter its price this will create a powerful cycle of value.
 
 Bitcoins will become more useful and necessary as they allow Bitcoin holders to buy more things, which in turn is what makes any currency valuable and useful. The more things you can buy, the more Bitcoin you will need, the higher the demand for Bitcoin, the higher its value.
 
-Think for a second what blogs did for the publishing and writing industries, how they enabled people from all over the world to write about very specific topics and find a long tail of niche audiences. Blogs are a huge decentralized network, however this network is made of independent nodes we get to find through search engines, links from friends and rss feeds. 
+When you look at Internet powerhouses like Amazon, eBay or even social networks like Facebook, these companies realized that they could create businesses that wouldn't have existed before the internet, what they did was aggregate store owners, content creators, and personal pages into centralized hubs with good enough tools to create what seem like endless catalogs of products and content available 24/7.
 
-When you look at Internet powerhouses like Amazon, eBay or even social networks like Facebook, these companies realized that they could create businesses that wouldn't have existed before the internet, what they did was aggregate store owners, content creators, and personal pages into centralized hubs with good enough tools to create what seem like endless catalogs of products and content available 24/7. 
-
-No malls, megastores or content empires can ever compete against them, and so much centralization is not healthy, specially when I feel we've been used, hundreds of millions of people create and promote content while the likes of Facebook get all the advertising money while selling our private data. Meanwhile ebay and Amazon make millions of dollars in listing fees, advertisement and seller commissions.
+Now that we have Bitcoin we can create an entire new industry that has the potential to leave the likes of Amazon, eBay and Facebook on its tracks, what happens when you can finally decentralize the ownership of content and e-commerce in the world?
 
 ## What if?
 
-Now think for a second what if we could have all of those wordpress blogs connected to a marketplace that no central entity owns, what if we could have social network profiles that belonged to us without censorship all connected in a marketplace fashion, what if we could have our own stores all together to achieve the same infinite catalog effect amazon and ebay have, and what if those stores wouldn't suffer from the limitations imposed by our old controlling, limited and inneficient banking systems?
+What if we could have all of those wordpress blogs connected to a marketplace that no central entity owns, what if we could have social network profiles that belonged to us without censorship all connected in a marketplace fashion, what if we could have our own stores all together to achieve the same infinite catalog effect amazon and ebay have, and what if those stores wouldn't suffer from the limitations imposed by our old controlling, limited and inneficient banking systems?
 
 ## How do we get there?
 
-We have built a proof of concept for a simple decentralized network of stores which harness the power of tens of millions of nodes running on the BitTorrent DHT network. 
+We have built a working proof of concept for a simple decentralized network of stores which harnesses the power of the BitTorrent DHT, a proven, free, opensource, scalable, decentralized network of tens of millions of live connected nodes.
 
-Stores owners can create as many product listings as they can for free, and when they sell their products they don't need to pay third parties for comissions (except for miner fees which are paid by the customers), and best of all, the money from the purchases is instantly available in electronic cash: Bitcoin (forget those 30 day floating periods, or accounts frozen due to changes in marketplace regulations)
+By adding Bitcoin to the technology stack we now have a platform that can be used to decentralize commerce and content, the two together are finally here to decentralize legal e-commerce and make it reachable to any entrepreneur in the world.
 
-Users come via web browser to a website and they are randomly redirected to any of the p2p nodes online which act as search servers for the entire network and store fronts for their own products.
- 
-Bitcoin integration is done using Bitpay's API, all product listings will be created using fiat currency (USD), no need to deal with exchange rates or worry about the Bitcoin price and its volatility. 
+Product listings may be published to the network from any existing e-commerce catalog.
 
-Store owners are required to have a Bitpay account API key ans this means seller anonymity and illegal goods are not a features of this network, we want to have the longest tail of products distributed product catalog of legal goods that outcompetes with the likes of Amazon, eBay and Alibaba.
+Stores owners can create as many product listings as they can for free, and when they sell their products they don't need to pay third parties for comissions (except for miner fees which are paid by the customers), and best of all, the money from the purchases is available in about 15 minutes in electronic cash and settleable to fiat in any proportion you choose thanks to Bitpay. 
+
+If you have any experience with Amazon forget about long settlement periods, or eBay accounts frozen due to recent changes in their terms of service.
+
+Users don't need to install any special software to access the network, they can access the catalog via web browser, the entry nodes randomly redirect shoppers to any of the peer stores, these in turn act as search servers for the entire network and store fronts for their own products.
  
-All the stores will make a server-based p2p network, on which nodes collaborate to provide product indexing and search.
- 
-Buyers only need a web browser pointed to [http://seller.trade](http://seller.trade) and a Bitcoin wallet to make purchases.
+Bitcoin integration is done using Bitpay's API, as we still live in a fiat world, all product listings are created using fiat currency (USD), sellers don't need to deal with price changes or exchange rate anxiety.
+
+Store owners are required to have a Bitpay account by design, this means seller anonymity and illegal goods are not a features of this network.
+
+It is our goal to connect sellers from every country in the world to put together the longest tail of product offering the internet has ever seen, and there's nothing Amazon, ebay and Alibaba will be able to do about it, unless they integrate with Bitcoin.
 
 ## TO DO:
 - ~~Point DNS records to seller.trade~~.

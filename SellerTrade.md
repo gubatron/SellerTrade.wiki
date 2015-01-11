@@ -32,7 +32,7 @@ What if we could have all of those wordpress blogs connected to a marketplace th
 
 Some of us have heard Andreas M. Antonopoulos talk about the other six billion and how they can be empowered by Bitcoin. The truth is, unless you make it easy for those six billion to buy/sell things for Bitcoin it's not going anywhere.
 
-We have built a working proof of concept for a simple decentralized network of stores which harnesses the power of the BitTorrent DHT, a proven, free, opensource, scalable, decentralized network of tens of millions of live connected nodes.
+We have built a proof of concept called SellerTrade, a simple decentralized network of stores which harnesses the power of the BitTorrent DHT network, a proven, free, opensource, scalable, decentralized network that connects tens of millions of computers.
 
 By adding Bitcoin to the technology stack we now have a platform that can be used to decentralize commerce and content, the two together are finally here to decentralize legal e-commerce and make it reachable to any entrepreneur in the world.
 

@@ -9,7 +9,7 @@ One of Bitcoin's biggest problem is the fact that it's not valued by itself, Bit
 
 Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter a world of global and local electronic commerce. The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay hefty fees that puts e-commerce out of reach in the developed world, and the potential multibillion dollar market of microtransactions.
 
-Another problem Bitcoin has is thatusers in developed countries don't feel the need to use it, and this is because they haven't found out outlets which will let them buy things their credit cards can't.
+Another problem Bitcoin has is that users in developed countries don't feel the need to use it, and this is because they haven't found out outlets which will let them buy things their credit cards can't.
 
 We believe that if we enable any entrepreneur, in any part of the world, to sell any product no matter its price this will create a powerful cycle of value.
 
@@ -24,6 +24,8 @@ Now that we have Bitcoin we can create an entire new industry that has the poten
 What if we could have all of those wordpress blogs connected to a marketplace that no central entity owns, what if we could have social network profiles that belonged to us without censorship all connected in a marketplace fashion, what if we could have our own stores all together to achieve the same infinite catalog effect amazon and ebay have, and what if those stores wouldn't suffer from the limitations imposed by our old controlling, limited and inneficient banking systems?
 
 ## How do we get there?
+
+Some of us have heard Andreas M. Antonopoulos talk about the other six billion and how they can be empowered by Bitcoin. The truth is, unless you make it easy for those six billion to buy/sell things for Bitcoin it's not going anywhere.
 
 We have built a working proof of concept for a simple decentralized network of stores which harnesses the power of the BitTorrent DHT, a proven, free, opensource, scalable, decentralized network of tens of millions of live connected nodes.
 

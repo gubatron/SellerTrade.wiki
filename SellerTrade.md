@@ -26,6 +26,8 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - Stores should serve a search page, and a product page.
 - Product search results link to the nodes serving such products.
 - Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.
+- Load product lists on 2 different Bitpay accounts.
+- Prepare pitch and demo.
 
 ## Technology Requirements
 - Java 1.7 or higher.

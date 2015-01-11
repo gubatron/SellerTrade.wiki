@@ -55,6 +55,7 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - frostwire-jlibtorrent
 - One machine hosting Bootstrap DHT server, and HTTP redirector to announced peers.
 - Jetty (or any servlet container)
+- Server with public IP address, one open TCP port (preferably proxied via a web server's port 80) and all UDP ports open on the firewall.
 
 ### Buyer
 - A Web browser.

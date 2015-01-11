@@ -7,7 +7,9 @@ _Inspired by the OpenBazaar project ideals we'll be hacking a server-sided selle
 
 One of Bitcoin's biggest problem is the fact that it's not valued by itself, Bitcoin's intrinsic value should come through its usefulness. You see, a currency is only as valuable as it's useful, and it's only as useful as it is accepted in exchange for goods and services.
 
-Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter a world of global and local electronic commerce. The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay hefty fees that puts e-commerce out of reach in the developed world, and the potential multibillion dollar market of microtransactions.
+Bitcoin has the power to enable the unbanked cash societies to enter a world of global and local electronic commerce. 
+
+The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay high fees that puts e-commerce out of reach in the developed world, and a potential multibillion dollar market of microtransactions. (Where's my 99 cent store online?)
 
 Another problem Bitcoin has is that users in developed countries don't feel the need to use it, and this is because they haven't found out outlets which will let them buy things their credit cards can't.
 

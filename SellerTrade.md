@@ -5,6 +5,9 @@ _Inspired by the OpenBazaar project ideals we'll be hacking a server-sided selle
 
 ## Why?
 
+Hello judges, participants and organizers of the Miami Bitcoin Hackathon.
+Hello fellow Redditors and Bitcoiners worldwide.
+
 One of Bitcoin's biggest problem is the fact that it's not valued by itself, Bitcoin's intrinsic value should come through its usefulness. You see, a currency is only as valuable as it's useful, and it's only as useful as it is accepted in exchange for goods and services.
 
 Bitcoin has the power to enable the unbanked cash societies to enter a world of global and local electronic commerce. 

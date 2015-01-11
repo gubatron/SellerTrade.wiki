@@ -9,7 +9,9 @@ One of Bitcoin's biggest problem is the fact that it's not valued by itself, Bit
 
 Bitcoin has the power to enable the unbanked cash society entrepreneurs to enter a world of global and local electronic commerce. The current state of affairs for e-commerce requires participants to have credit cards, merchant accounts, and pay hefty fees that eliminate the possibility of selling products worth cents (micropayments).
 
-On the other hand, Bitcoin users in developed countries don't have enough outlets to spend their bitcoins. We believe that enabling people to sell things for Bitcoin easily, creates a positive cycle on which your Bitcoins become more useful and necessary as they can allow Bitcoin holders to buy more things, which in turn is what makes any currency valuable and useful. The more you can buy, the more Bitcoin you will need, the higher the demand for Bitcoin, and possibly the higher the value.
+On the other hand, Bitcoin users in developed countries don't have enough outlets to spend their bitcoins. We believe that enabling people to sell things for Bitcoin easily, creates a positive cycle of value.
+
+Bitcoins will become more useful and necessary as they allow Bitcoin holders to buy more things, which in turn is what makes any currency valuable and useful. The more things you can buy, the more Bitcoin you will need, the higher the demand for Bitcoin, the higher its value.
 
 Think for a second what blogs did for the publishing and writing industries, how they enabled people from all over the world to write about very specific topics and find a long tail of niche audiences. Blogs are a huge decentralized network, however this network is made of independent nodes we get to find through search engines, links from friends and rss feeds. 
 

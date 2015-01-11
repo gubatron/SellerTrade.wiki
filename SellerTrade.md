@@ -50,10 +50,15 @@ Buyers only need a web browser pointed to [http://seller.trade](http://seller.tr
 - Prepare pitch and demo.
 
 ## Technology Requirements
+### Seller
 - Java 1.7 or higher.
 - frostwire-jlibtorrent
 - One machine hosting Bootstrap DHT server, and HTTP redirector to announced peers.
 - Jetty (or any servlet container)
+
+### Buyer
+- A Web browser.
+- A Bitcoin wallet.
 
 ## Future Milestones
 

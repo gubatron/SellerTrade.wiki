@@ -63,9 +63,9 @@ It is our goal to connect sellers from every country in the world to put togethe
 - ~~Stores announce themselves on DHT using `sha1("sellertrade:product:keyword:"+keyword)` for each distinct keyword related to products the stores are selling.~~
 - ~~Implement HTTP/JSON Search servlet.~~
 - ~~Create Templating Service.~~
-- Stores should serve a search page, and a product page.
-- Product search results link to the nodes serving such products.
-- Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.
+- ~~Stores should serve a search page, and a product page.~~
+- ~~Product search results link to the nodes serving such products.~~
+- ~~Product page lists information about product and BUY link. This page must be served from node selling the product, there's no concept of shopping cart for simplicity.~~
 - Load product lists on 2 different Bitpay accounts.
 - Prepare pitch and demo.
 

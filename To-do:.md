@@ -9,7 +9,7 @@ All the stores will make a server-based p2p network, on which nodes collaborate 
 Buyers only need a web browser pointed to seller.trade and a Bitcoin wallet to make purchases.
 
 ## TO DO:
-
+- https://developers.coinbase.com/api#create-a-bitcoin-address
 - Build Bootstrap-DHT server at dht.seller.trade (https://github.com/bittorrent/bootstrap-dht)
 - Stores announce themselves at `sha1("hello.seller.trade")`, this key is used to redirect visitors
   to store nodes.
